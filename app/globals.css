@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: linear-gradient(135deg, #060314 0%, #0d0520 45%, #0a1a0a 100%);
+  background-attachment: fixed;
+  color: #e8e0ff;
+  font-family: Inter, sans-serif;
+  min-height: 100vh;
+}
+input[type=date]::-webkit-calendar-picker-indicator,
+input[type=time]::-webkit-calendar-picker-indicator { filter: invert(.6) sepia(1) saturate(5) hue-rotate(220deg); }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0d0520; }
+::-webkit-scrollbar-thumb { background: #3d2a6e; border-radius: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
